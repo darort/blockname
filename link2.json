@@ -1,6 +1,6 @@
 {
   "enabled": false,
-  "buttonText": "KPS!",
+  "buttonText": "ចុចអីចុចម៉េ",
   "buttonUrl": "https://cloud.kingwin.app/s/MdTjkkkjjFTQdPn",
 
   "buttonStyle": {
@@ -13,7 +13,7 @@
   },
 
   "label": {
-    "text": "KPS!",
+    "text": "ចុចអីចុចម៉េស",
     "clickable": true,
     "labelLink": "https://cloud.kingwin.app/s/MdTjkkkjjFTQdPn",
     "color": "#007bff",
